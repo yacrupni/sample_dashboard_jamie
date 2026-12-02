@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Family schedule — demo</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<div class="demo">Interactive mockup · Fictional family and data · Demo date: Wednesday, December 2, 2026</div>
+<header><div><h1>Family schedule</h1><p>Alex, 5 · Sam, 2</p></div><button id="connections">Sources & connections</button></header>
+<main>
+<section aria-labelledby="action-title"><div class="section-heading"><h2 id="action-title">Needs your attention</h2><span id="action-count"></span></div><div id="actions" class="actions"></div><button id="more-tasks" class="text-button" style="margin-top:12px" hidden></button></section>
+<div class="toolbar"><div role="group" aria-label="Schedule view" class="segmented"><button id="week-tab" aria-pressed="true">This week</button><button id="ahead-tab" aria-pressed="false">Further ahead</button></div><label>Show <select id="child"><option value="all">Both kids</option><option>Alex</option><option>Sam</option></select></label></div>
+<section aria-labelledby="schedule-title"><div class="section-heading schedule-heading"><div><h2 id="schedule-title"></h2><p id="view-note"></p></div><div id="week-nav"><button id="prev" aria-label="Previous week">Previous</button><button id="next" aria-label="Next week">Next</button></div></div><div id="schedule"></div></section>
+<footer><span>All times Eastern. Source previews use sample messages; nothing is connected or sent.</span><button id="export">Download sample calendar</button></footer>
+</main>
+<dialog id="detail" aria-labelledby="dialog-title"><div class="dialog-head"><h2 id="dialog-title"></h2><button id="close" aria-label="Close dialog">Close</button></div><div id="dialog-body"></div></dialog>
+<script src="data.js"></script><script src="app.js"></script></body></html>
